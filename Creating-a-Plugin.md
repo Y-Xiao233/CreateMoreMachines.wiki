@@ -14,7 +14,7 @@ public class ModCMMPlugin implements ICMMPlugin{
     //required
     public void registryRegistrate(){
         //Register an existing CreateRegistry into the plugin
-        //CMMTier.of();
+        //CMMTier.of(registry);
 
        //Register a CreateRegistry with mod id as namespace to this plugin
        //CMMTier.createRegistrate(modid)
@@ -23,8 +23,8 @@ public class ModCMMPlugin implements ICMMPlugin{
     //optional
     public void registryTiers(){
         //example
-        CMMTier.create(CreateMoreMachines.makeId("brass"))
-                .fromConfig(CMMConfig.BRASS)
+        CMMTier.create(id)
+                .fromConfig(config)
                 .defaultRenderer();
     }
 
