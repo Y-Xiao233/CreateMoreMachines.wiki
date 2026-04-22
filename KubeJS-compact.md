@@ -1,5 +1,5 @@
 ### Add new Tier for known advanced machines
-
+## Need after version 2.0!!!
 in ```startup_script```
 ```javascript
 CMMEvent.registryTier(event =>{
