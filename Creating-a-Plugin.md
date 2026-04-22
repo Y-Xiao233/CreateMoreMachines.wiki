@@ -1,4 +1,4 @@
-Create More Machines uses a annotation to find your mod plugin class.
+Create More Machines uses the annotation to find your mod plugin class.
 ### Required
 ```ModCMMPlugin.java```
 ```java
