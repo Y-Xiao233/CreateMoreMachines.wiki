@@ -16,8 +16,8 @@ public class ModCMMPlugin implements ICMMPlugin{
         //Register an existing CreateRegistry into the plugin
         //CMMTier.of(registry);
 
-       //Register a CreateRegistry with mod id as namespace to this plugin
-       //CMMTier.createRegistrate(modid)
+        //Register a CreateRegistry with mod id as namespace to this plugin
+        //CMMTier.createRegistrate(modid)
     }
 
     //optional
