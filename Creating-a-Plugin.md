@@ -44,6 +44,11 @@ public class ModCMMPlugin implements ICMMPlugin{
         //It will be executed towards the end of registration
     }
 
+    //optional
+    public void onPostRegisterTier() {
+        //You can disabled some machines here
+        //BRASS.without(BuiltInAdvancedMachineTypes.FLUID_TANK, BuiltInAdvancedMachineTypes.STEAM_ENGINE);
+    }
 }
 ```
 
